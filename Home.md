@@ -1,8 +1,8 @@
 # Welcome to the toastmasterTest wiki!
 
-The aim of this Jekyll site is to generate an easy to maintain Toastmaster club template.
+The aim of this Jekyll site is to generate an easy to maintain Toastmaster club template. This github repo is very much a 'work in progress'.
 
-A wordpress version has also been created which looks like this
+A wordpress version has been created with a home-brew template converted from a Bootstrap 3 template. It's not available to the public just yet but looks like below. The immediate aim is to get this Jekyll + gh-pages site to look and feel very similar.
 
 ![Hero section with a large button branded like the meet up site and clearly showing the date of the next meet up](https://dl.dropboxusercontent.com/u/97758216/Toast%20img%20jpg/Toast%20img%201.jpg)
 
