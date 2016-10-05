@@ -31,6 +31,8 @@ The design is based on [Toastmaster brand information](http://www.toastmasters.o
 - [ ] Use Meetup or Facebook private API to create polls for who want to do the next role. 
 
 
+
+
 ![Hero section with a large button branded like the meet up site and clearly showing the date of the next meet up](https://dl.dropboxusercontent.com/u/97758216/Toast%20img%20jpg/Toast%20img%201.jpg)
 ![The about section describes the club and introduces some team members](https://dl.dropboxusercontent.com/u/97758216/Toast%20img%20jpg/toast%20img%202.jpg)
 ![Some videos showing Toastmaster tips and members using public speaking skills](https://dl.dropboxusercontent.com/u/97758216/Toast%20img%20jpg/toast%20img%203.jpg)
