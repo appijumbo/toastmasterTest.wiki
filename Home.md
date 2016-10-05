@@ -10,10 +10,13 @@ The design is based on [Toastmaster brand information](http://www.toastmasters.o
 
 ### Phase 1
 
--[] Add Meetup API download capability to automatically generate the next meet up date for the meet up button
--[] Connect contact form to suitable API thats Jekyll compatible
--[] Fix terms button so it displays the terms and conditions.Currently terms and conditions do not display when 'Terms' is clicked
--[] Make the club name text larger and positioned in line with the bottom of the logo when on larger screen.
+-[ ] Add Meetup API download capability to automatically generate the next meet up date for the meet up button
+
+-[ ] Connect contact form to suitable API thats Jekyll compatible
+
+-[ ] Fix terms button so it displays the terms and conditions.Currently terms and conditions do not display when 'Terms' is clicked
+
+-[ ] Make the club name text larger and positioned in line with the bottom of the logo when on larger screen.
 
 
 ### Phase 2
