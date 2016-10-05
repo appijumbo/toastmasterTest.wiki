@@ -21,9 +21,13 @@ The design is based on [Toastmaster brand information](http://www.toastmasters.o
 ### Phase 2
 
 - [ ] Add a 'Members' page (a public page but only intended for members)
+
 - [ ] Group resources focused on meeting roles for typical roles and needs, link descriptions to dropbox/google drive and Toastmasters guides added
+
 - [ ] Grouped resources for general public speaking tips added
+
 - [ ] Add Facebook and perhaps other social media to act as news feeds
+
 - [ ] Use Meetup or Facebook private API to create polls for who want to do the next role. 
 
 
