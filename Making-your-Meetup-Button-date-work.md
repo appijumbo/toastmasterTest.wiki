@@ -31,6 +31,6 @@ The Meetup button gets its date from your clubs Meetup site. This is how to set 
 
 8. Now carefully copy the signed URL, this is unique for your club.
 
-9. This meetup API needs to be pasted into ‘clubInfo.yml’ and overwrites the one already their.
+9. This meetup API needs to be pasted into ‘clubInfo.yml’ next to ' meetupApi: ' and overwrites the one already their.  For example   meetupApi : https://api.meetup.com/Amazing-Speaking-Club/events?photo-host=public&page=1&sig_id=155522042&only=time&sig=9235d30934d8d1de7af5c64931c6786adbb1f0d5
 
 10. Save your clubInfo.yml
