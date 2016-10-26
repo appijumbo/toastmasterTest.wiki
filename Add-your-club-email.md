@@ -5,6 +5,6 @@ The club email is used to receive new members contact detail. The site uses a se
 
 Open up the ' clubInfo.yml' file in gh-pages and under clubEmail change the clubs email setting
 
-Example if your club were called 'Amazing Toastmaster Club' your email might be
+Example if your club were called 'Amazing Club' your email might be
 
-clubEmail: club@amazingtostmasterclub.com
+clubEmail: club@amazingclub.com
