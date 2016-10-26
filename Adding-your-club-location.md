@@ -6,11 +6,11 @@ Go to Google Maps and type in the location of your venue
 
 Click on share and copy this link
 
-Now open up ' clubInfo.yml' on your clubs gh-pages site in Github
+Now open up "``clubInfo.yml``" on your clubs gh-pages site in Github
 
 under goolemap paste in your location
 
 it should look something like
 
-googlemap:
-https://www.google.co.uk/maps/place/.....etc etc
+``googlemap:
+https://www.google.co.uk/maps/place/.....etc etc``
