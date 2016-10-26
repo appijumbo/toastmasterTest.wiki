@@ -7,4 +7,4 @@ Open up the ' clubInfo.yml' file in gh-pages and under clubEmail change the club
 
 Example if your club were called 'Amazing Club' your email might be
 
-clubEmail: club@amazingclub.com
+``clubEmail: club@amazingclub.com``
